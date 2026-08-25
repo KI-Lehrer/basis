@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stationenplan – Interaktive Lernreise | PICTS Basismodul</title>
+  <meta name="description" content="Eine interaktive Timeline-Lernreise durch die Stationen und Meilensteine des PICTS Basismoduls. Von der Ausgangslage bis zum kantonalen Netzwerk.">
+  
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Progress Bar -->
+  <div id="scroll-progress-container" aria-hidden="true">
+    <div id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-accent">PICTS</span> Lernreise
+      </div>
+      <nav class="nav-controls">
+        <button id="theme-toggle" class="icon-button" aria-label="Farbschema umschalten" title="Farbschema umschalten">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-background" style="background-image: url('images/hero.jpg');" aria-hidden="true"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">PICTS Basismodul • Verdichtungsauftrag</p>
+      <h1 class="hero-title">Reflexion der Lernprozesse</h1>
+      <p class="hero-description">
+        Ein interaktiver Rückblick auf die persönliche Entwicklung, methodische Meilensteine und den Praxistransfer während des PICTS Basismoduls. Scrollen Sie nach unten, um die Stationen zu erkunden.
+      </p>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="mouse-icon"><span class="wheel"></span></span>
+        <span class="scroll-text">Scrolle nach unten</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <main class="timeline-container">
+    <div class="timeline-line" id="timeline-scroll-line" aria-hidden="true"></div>
+    
+    <!-- Station 1 -->
+    <div class="timeline-item" id="station-1" data-index="1">
+      <div class="timeline-marker" aria-hidden="true">1</div>
+      <div class="timeline-card">
+        <div class="card-image-wrapper">
+          <img src="images/station1.jpg" alt="Illustration Ausgangslage: Eine Schulklasse 5c mit einem Start-Symbol" loading="lazy">
+        </div>
+        <div class="card-content">
+          <span class="station-badge">Station 1</span>
+          <h2 class="card-title">Ausgangslage</h2>
+          <p class="card-excerpt">Start ins PICTS Basismodul während der intensiven Zeit als Klassenlehrer der 5c.</p>
+          <button class="btn btn-primary open-details-btn" data-target="1">Mehr erfahren</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Station 2 -->
+    <div class="timeline-item" id="station-2" data-index="2">
+      <div class="timeline-marker" aria-hidden="true">2</div>
+      <div class="timeline-card">
+        <div class="card-image-wrapper">
+          <img src="images/station2.jpg" alt="Illustration Eigene Lernwebsites programmieren" loading="lazy">
+        </div>
+        <div class="card-content">
+          <span class="station-badge">Station 2</span>
+          <h2 class="card-title">Modell, das sich bewährt hat</h2>
+          <p class="card-excerpt">Eigene Lernwebsites entwickeln – massgeschneiderte digitale Lernwerkzeuge selbst bauen.</p>
+          <button class="btn btn-primary open-details-btn" data-target="2">Mehr erfahren</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Station 3 -->
+    <div class="timeline-item" id="station-3" data-index="3">
+      <div class="timeline-marker" aria-hidden="true">3</div>
+      <div class="timeline-card">
+        <div class="card-image-wrapper">
+          <img src="images/station3.jpg" alt="Illustration Support-Erfahrung und Aufbau des PICTS Netzwerks Aargau" loading="lazy">
+        </div>
+        <div class="card-content">
+          <span class="station-badge">Station 3</span>
+          <h2 class="card-title">Support-Erfahrung</h2>
+          <p class="card-excerpt">Aufbau der Initiative PICTS-Netzwerk Aargau (picts-ag.ch) – vom Einzelsupport zum Netzwerk.</p>
+          <button class="btn btn-primary open-details-btn" data-target="3">Mehr erfahren</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Station 4 -->
+    <div class="timeline-item" id="station-4" data-index="4">
+      <div class="timeline-marker" aria-hidden="true">4</div>
+      <div class="timeline-card">
+        <div class="card-image-wrapper">
+          <img src="images/station4.jpg" alt="Illustration Methodischer Lernmoment: Vorlagen und Raster" loading="lazy">
+        </div>
+        <div class="card-content">
+          <span class="station-badge">Station 4</span>
+          <h2 class="card-title">Methodischer Lernmoment</h2>
+          <p class="card-excerpt">Vom generischen Material zu wiederverwendbaren Vorlagen und interaktiven Arbeitsblättern.</p>
+          <button class="btn btn-primary open-details-btn" data-target="4">Mehr erfahren</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Station 5 -->
+    <div class="timeline-item" id="station-5" data-index="5">
+      <div class="timeline-marker" aria-hidden="true">5</div>
+      <div class="timeline-card">
+        <div class="card-image-wrapper">
+          <img src="images/station5.jpg" alt="Illustration Erkenntnis als Lernender: Neue Softwaretools" loading="lazy">
+        </div>
+        <div class="card-content">
+          <span class="station-badge">Station 5</span>
+          <h2 class="card-title">Erkenntnis als Lernender</h2>
+          <p class="card-excerpt">Vielfältige neue Tools und digitale Arbeitsformen direkt im Unterricht mit SuS erproben.</p>
+          <button class="btn btn-primary open-details-btn" data-target="5">Mehr erfahren</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Station 6 -->
+    <div class="timeline-item" id="station-6" data-index="6">
+      <div class="timeline-marker" aria-hidden="true">6</div>
+      <div class="timeline-card">
+        <div class="card-image-wrapper">
+          <img src="images/station6.jpg" alt="Illustration Praxistransfer: Schulstart, Evulpo und Regeln nach Neuer Autorität" loading="lazy">
+        </div>
+        <div class="card-content">
+          <span class="station-badge">Station 6</span>
+          <h2 class="card-title">Praxistransfer</h2>
+          <p class="card-excerpt">Direkte Anwendung der PICTS-Learnings im Schulstart: Logins, Elternbriefe und Neue Autorität.</p>
+          <button class="btn btn-primary open-details-btn" data-target="6">Mehr erfahren</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Station 7 -->
+    <div class="timeline-item" id="station-7" data-index="7">
+      <div class="timeline-marker" aria-hidden="true">7</div>
+      <div class="timeline-card">
+        <div class="card-image-wrapper">
+          <img src="images/station7.jpg" alt="Illustration Ausblick: Weiterführung des Netzwerks Aargau" loading="lazy">
+        </div>
+        <div class="card-content">
+          <span class="station-badge">Station 7</span>
+          <h2 class="card-title">Ausblick</h2>
+          <p class="card-excerpt">Wie es weitergeht: Ausbau des Netzwerks (picts-ag.ch) und eigene Software-Weiterentwicklung.</p>
+          <button class="btn btn-primary open-details-btn" data-target="7">Mehr erfahren</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Interactive Modal Dialog -->
+  <dialog id="details-dialog" closedby="any" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <div class="dialog-content-wrapper">
+      <button class="close-dialog-btn" id="close-dialog" aria-label="Schliessen">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="dialog-image-container">
+        <img id="dialog-image" src="" alt="">
+      </div>
+      <div class="dialog-text-container">
+        <span class="station-badge" id="dialog-badge">Station</span>
+        <h2 id="dialog-title">Station Titel</h2>
+        <div id="dialog-description">
+          <!-- Populated via Javascript -->
+        </div>
+        <div class="dialog-footer">
+          <button class="btn btn-secondary" id="close-dialog-btn-footer">Schliessen</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 PICTS Lernreise. Entwickelt im Rahmen des PICTS Basismoduls.</p>
+      <p class="footer-subtext">Massgeschneiderte digitale Lernwerkzeuge & Netzwerke</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
